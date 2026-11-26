@@ -1,0 +1,7 @@
+<UserControl x:Class="DoDA.NativeFeasibility.Xaml.ProbeControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Grid>
+    <TextBlock Text="DoDA XAML compilation probe" />
+  </Grid>
+</UserControl>

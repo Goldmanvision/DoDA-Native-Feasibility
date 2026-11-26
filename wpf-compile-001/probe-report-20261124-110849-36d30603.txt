@@ -1,0 +1,82 @@
+RUN: 20261124-110849-36d30603
+PLAN: NA-043
+TEST DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001
+STARTED: 2026-11-24T11:08:49.9491597-05:00
+NETWORK BOUNDARY: empty configured sources; no network sandbox or traffic-monitoring claim.
+INPUT: global.json | 4C0B68D0D6C03582DB7D53A68310746A0D6282A64382EF4E289F49829304FE03
+INPUT: NuGet.Config | B4C6A4DFA2B4EC6353B91D57478A2CBBBF775858410AD0D7D6733BAE5A919E9E
+INPUT: WpfCompileProbe.csproj | 898590AC7CCF4D228D795C6A981BAAB44A521195BB811690E7523FE633270639
+INPUT: Probe.cs | CE7DD4CE55CF8E803BCBA0469DBEFFEB586FD3B53D90F27C18D3B5B5065917C0
+HOST: C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe | 8645B49C48718AD95852EC96695796E49F91B432BA22B7A84A1CC93F910A7868
+CHILD ENVIRONMENT: private CLI/cache/temp paths; CLI telemetry opt-out; workload resolver and update notification disabled.
+MSBUILD: ancestor imports disabled; single-node operation; node reuse and shared compiler disabled.
+ENVIRONMENT: child-process overrides only; caller environment not modified.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" --version
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001
+TIMEOUT SECONDS: 30
+EXIT: 01-version | 0 | elapsed 0.18 seconds
+01-version STDOUT:
+10.0.201
+
+01-version STDERR:
+
+LOG: 01-version.stdout.log | 47DFED4674E75692B32E63AB0C41341F610AA307494CFAE8DEE6FF6872C9E3D5
+LOG: 01-version.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+SDK SELECTION: 10.0.201 confirmed from probe working directory.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" restore WpfCompileProbe.csproj --configfile NuGet.Config --packages .packages -p:NuGetAudit=false -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001
+TIMEOUT SECONDS: 120
+EXIT: 02-restore | 0 | elapsed 1.45 seconds
+02-restore STDOUT:
+  Determining projects to restore...
+  Restored E:\Dev\DoDA-Native-Feasibility\wpf-compile-001\WpfCompileProbe.csproj (in 81 ms).
+
+02-restore STDERR:
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.201
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+
+LOG: 02-restore.stdout.log | BC51313A9C04060509F819ACAB19FA49018AB84A4016BA95FA01E0E37920E6E3
+LOG: 02-restore.stderr.log | B297CF6EDDA59B6B981978A338C6EEE1B074146F89A5C1A5280DE405EF815F2A
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" build WpfCompileProbe.csproj --no-restore --configuration Debug -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001
+TIMEOUT SECONDS: 120
+EXIT: 03-build | 0 | elapsed 3.68 seconds
+03-build STDOUT:
+  WpfCompileProbe -> E:\Dev\DoDA-Native-Feasibility\wpf-compile-001\bin\Debug\net10.0-windows\WpfCompileProbe.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.42
+
+03-build STDERR:
+
+LOG: 03-build.stdout.log | 4AD3F4F7FE48193541F41E0A2D1FC535A422E21C5D5EB716F5AD3F1023612C72
+LOG: 03-build.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+OUTPUT LIBRARY: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001\bin\Debug\net10.0-windows\WpfCompileProbe.dll
+OUTPUT SHA256: 32B94477F9725741F01354898B29FAFF3711FB44F8A46A7889A0BA7A7BAE394E
+OUTPUT BYTES: 4096
+RESTORE ASSETS SHA256: E56223D1B49461C4652D6E08D64DF0CEA6A678E6AD9434A469249510B9DD0A19
+RESTORE ASSETS: zero package-type libraries recorded.
+RESULT: ISOLATED WPF-REFERENCE LIBRARY COMPILATION PASSED.
+TRACKED DOCUMENTATION AND HOST IDENTITIES: unchanged.
+PROBE INPUT IDENTITIES: unchanged.
+PROBE FILES AND LOGS RETAINED: E:\Dev\DoDA-Native-Feasibility\wpf-compile-001
+FINAL STATUS: PROBE PASSED WITHIN RECORDED SCOPE.
+LIMIT: tracked-file checks are not exhaustive monitoring of all filesystem writes.
+OUTPUT LAUNCH / XAML / WEBVIEW2 / UI / AUTHENTICATION / RUNTIME ACCEPTANCE: not tested.
+SDK/WORKLOAD INSTALLATION / REPAIR / PUBLISHING: not requested by this block.
+MARKDOWN / CSV / GENERATED HTML RESULT INTEGRATION: pending; execution report is intermediate evidence.
+FINISHED: 2026-11-24T11:08:55.5364505-05:00

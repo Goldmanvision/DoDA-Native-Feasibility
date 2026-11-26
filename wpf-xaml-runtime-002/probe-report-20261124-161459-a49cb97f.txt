@@ -1,0 +1,136 @@
+RUN: 20261124-161459-a49cb97f
+PLAN: NA-052
+TEST DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+STARTED: 2026-11-24T16:14:59.6001659-05:00
+NETWORK BOUNDARY: configuration restrictions only; no sandbox or traffic-monitoring claim.
+LOG BOUND: 2 MB per stream, polled and checked after exit.
+BASELINE: documentation, host and 41 prior-probe evidence identities verified.
+INPUT: Program.cs | F37127F8692A035C5C31BE7B5B4869508B089D5668C723592CBD1F103D568954
+INPUT: global.json | 4C0B68D0D6C03582DB7D53A68310746A0D6282A64382EF4E289F49829304FE03
+INPUT: WpfXamlRuntimeProbe.csproj | 6BD93983A5DCDDEAB50159B2C7300AE4886195DA4F09F786DF7F070B066ADB3F
+INPUT: NuGet.Config | B4C6A4DFA2B4EC6353B91D57478A2CBBBF775858410AD0D7D6733BAE5A919E9E
+INPUT: lib\WpfXamlCompileProbe.dll | B1420943AF38D146DFF28A4EC35847567B1DBE22270EA4C84702A0E65ACE2A63
+SOURCE ASSERTIONS: exact corrected hash and enumeration block verified; defective collection pattern absent.
+HOST: C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe | 8645B49C48718AD95852EC96695796E49F91B432BA22B7A84A1CC93F910A7868
+CHILD CONTROLS: private CLI/cache/temp paths; telemetry opt-out; workload resolver/update notification disabled; ancestor imports disabled; no shared compiler or node reuse.
+CALLER ENVIRONMENT: not modified.
+EXECUTION: separate child only; no assembly loading in ISE or visible-window calls.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" --version
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+TIMEOUT SECONDS: 30
+EXIT: 01-version | 0 | elapsed 0.21 seconds
+01-version STDOUT:
+10.0.201
+
+01-version STDERR:
+
+LOG: 01-version.stdout.log | 47DFED4674E75692B32E63AB0C41341F610AA307494CFAE8DEE6FF6872C9E3D5
+LOG: 01-version.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+SDK SELECTION: 10.0.201 confirmed.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" restore WpfXamlRuntimeProbe.csproj --configfile NuGet.Config --packages .packages -p:NuGetAudit=false -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+TIMEOUT SECONDS: 120
+EXIT: 02-restore | 0 | elapsed 1.03 seconds
+02-restore STDOUT:
+  Determining projects to restore...
+  Restored E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002\WpfXamlRuntimeProbe.csproj (in 64 ms).
+
+02-restore STDERR:
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.201
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+
+LOG: 02-restore.stdout.log | E24020675D535EDF1B5303F7635C37427D2C7577C866556E175D016B05885C36
+LOG: 02-restore.stderr.log | B297CF6EDDA59B6B981978A338C6EEE1B074146F89A5C1A5280DE405EF815F2A
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" build WpfXamlRuntimeProbe.csproj --no-restore --configuration Debug -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+TIMEOUT SECONDS: 120
+EXIT: 03-build | 0 | elapsed 3.2 seconds
+03-build STDOUT:
+  WpfXamlRuntimeProbe -> E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002\bin\Debug\net10.0-windows\WpfXamlRuntimeProbe.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.95
+
+03-build STDERR:
+
+LOG: 03-build.stdout.log | 4596177D0F6DE7089302CE0F122570717F93549770455E2057EC7497C7533B19
+LOG: 03-build.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+BUILD COMMAND: succeeded; pre-runtime checks follow.
+ARTIFACT: bin\Debug\net10.0-windows\WpfXamlRuntimeProbe.dll | C1DB0B85D4F6466EAE65C089FC4D9EF4617537C9E1BD3C22166491B7B201EC78 | 7168 bytes
+ARTIFACT: bin\Debug\net10.0-windows\WpfXamlRuntimeProbe.deps.json | 6EF22C706DFBFC1230C17C847432AAD8516E75F7815EA462B58DC3DD5C757B9C | 874 bytes
+ARTIFACT: bin\Debug\net10.0-windows\WpfXamlRuntimeProbe.runtimeconfig.json | 039A0DEFB81019310FA2E8A17EF8D2AD086B1A37656149AA598F1F75893F2A22 | 447 bytes
+ARTIFACT: bin\Debug\net10.0-windows\WpfXamlCompileProbe.dll | B1420943AF38D146DFF28A4EC35847567B1DBE22270EA4C84702A0E65ACE2A63 | 6144 bytes
+ARTIFACT: obj\project.assets.json | 5EBF07CA68735ECF47D5FA1B84DFA2B356ACAD378D46594BBD43A4054E03C7A9 | 21985 bytes
+RESTORE ASSETS: zero package-type libraries recorded.
+GENERATED RUNTIMECONFIG:
+{
+  "runtimeOptions": {
+    "tfm": "net10.0",
+    "frameworks": [
+      {
+        "name": "Microsoft.NETCore.App",
+        "version": "10.0.0"
+      },
+      {
+        "name": "Microsoft.WindowsDesktop.App",
+        "version": "10.0.0"
+      }
+    ],
+    "configProperties": {
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+      "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false
+    }
+  }
+}
+GENERATED DEPS RUNTIME TARGET: .NETCoreApp,Version=v10.0
+GENERATED DEPS LIBRARIES: WpfXamlRuntimeProbe/1.0.0; WpfXamlCompileProbe/1.0.0.0
+PRE-RUNTIME: inputs and output dependency/configuration identities verified and read-locked.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" exec bin\Debug\net10.0-windows\WpfXamlRuntimeProbe.dll
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+TIMEOUT SECONDS: 30
+EXIT: 04-runtime | 0 | elapsed 0.61 seconds
+04-runtime STDOUT:
+CHECKPOINT: MAIN_ENTERED
+RUNTIME_VERSION: 10.0.5
+PROCESS_64BIT: True
+APARTMENT: STA
+CHECKPOINT: STA_CONFIRMED
+PROBE_ASSEMBLY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002\bin\Debug\net10.0-windows\WpfXamlCompileProbe.dll
+CHECKPOINT: CONTROL_CONSTRUCTED
+CHECKPOINT: CONTENT_VERIFIED
+RESULT: XAML_RUNTIME_CONTENT_PASS
+
+04-runtime STDERR:
+
+LOG: 04-runtime.stdout.log | 9202325640F99DC5FEA024F681F0435A7596C0662DA7E09621C0EDF51D0AC152
+LOG: 04-runtime.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+RUNTIME CHECK: RUNTIME_VERSION: 10.0.5
+LOADED-PROBE PATH VERIFIED: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002\bin\Debug\net10.0-windows\WpfXamlCompileProbe.dll
+RUNTIME CHECKPOINTS: expected sequence verified; exit 0.
+RUNTIME STDERR CHARACTERS: 0
+TRACKED DOCUMENTATION / HOST / 41 PRIOR-PROBE EVIDENCE IDENTITIES: unchanged.
+CORRECTED-PROBE INPUTS AND RECORDED OUTPUT IDENTITIES: unchanged.
+PROBE FILES AND LOGS RETAINED: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-002
+FINAL STATUS: CORRECTED NO-VISIBLE-WINDOW XAML RUNTIME CONTENT GATE PASSED.
+SCOPE: observed library loading, STA control construction and in-memory content checks only if verified above.
+VISIBLE WINDOW / MESSAGE LOOP / RENDERING / USER INTERACTION / FULL APPLICATION STARTUP: not tested.
+WEBVIEW2 / AUTHENTICATION / CONTROLLER SUPPORT / PRODUCTION ACCEPTANCE: not tested.
+NETWORK / FILESYSTEM LIMIT: configuration and tracked-file checks are not exhaustive monitoring or sandboxing.
+WORKLOAD DIAGNOSTICS: retain unresolved records; no update or repair performed by this wrapper.
+MANUAL SDK-FINDINGS REVIEW: remains separate.
+MARKDOWN / CSV / GENERATED HTML RESULT INTEGRATION: pending.
+FINISHED: 2026-11-24T16:15:07.2922677-05:00

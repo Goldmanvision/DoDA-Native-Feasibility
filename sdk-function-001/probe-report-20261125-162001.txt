@@ -1,0 +1,67 @@
+SDK FUNCTION PROBE sdk-function-001 | started 2026-11-25T16:20:01.5213704-05:00
+PLAN: three commands only (--version, --list-sdks, --list-runtimes) from the recorded Rider host; private child environment; 30 s timeout each. No restore, build, workload, new, publish, --info or run. No network sandbox or traffic-monitoring claim.
+PREFLIGHT: host hash, source global.json hash and three documentation hashes verified.
+BASELINE: probe-tree entries 256; profile paths before: C:\Users\nicka\.dotnet=False; C:\Users\nicka\.nuget=False; C:\Users\nicka\AppData\Roaming\NuGet=True; C:\Users\nicka\AppData\Local\NuGet=True
+CREATED: E:\Dev\DoDA-Native-Feasibility\sdk-function-001 with private .cli-home, .packages, .tmp and a hash-verified copy of global.json.
+
+COMMAND: dotnet --version | WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\sdk-function-001 | TIMEOUT SECONDS: 30
+EXIT: 01-version | 0 | elapsed 0.21 seconds | log bound exceeded: stdout=False stderr=False
+01-version STDOUT:
+  | 10.0.201
+  | 
+01-version STDERR:
+  | 
+LOG: 01-version.stdout.log | 47DFED4674E75692B32E63AB0C41341F610AA307494CFAE8DEE6FF6872C9E3D5
+LOG: 01-version.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+
+COMMAND: dotnet --list-sdks | WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\sdk-function-001 | TIMEOUT SECONDS: 30
+EXIT: 02-list-sdks | 0 | elapsed 0.02 seconds | log bound exceeded: stdout=False stderr=False
+02-list-sdks STDOUT:
+  | 10.0.201 [C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\sdk]
+  | 
+02-list-sdks STDERR:
+  | 
+LOG: 02-list-sdks.stdout.log | 6A636000F9998D18014B984B58D799EF018E0385A0964ADF78DF3387298BB98E
+LOG: 02-list-sdks.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+
+COMMAND: dotnet --list-runtimes | WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\sdk-function-001 | TIMEOUT SECONDS: 30
+EXIT: 03-list-runtimes | 0 | elapsed 0.02 seconds | log bound exceeded: stdout=False stderr=False
+03-list-runtimes STDOUT:
+  | Microsoft.AspNetCore.App 10.0.5 [C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\shared\Microsoft.AspNetCore.App]
+  | Microsoft.NETCore.App 10.0.5 [C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\shared\Microsoft.NETCore.App]
+  | Microsoft.WindowsDesktop.App 10.0.5 [C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\shared\Microsoft.WindowsDesktop.App]
+  | 
+03-list-runtimes STDERR:
+  | 
+LOG: 03-list-runtimes.stdout.log | F4A92AB548254267F8B755A80F7A378E9D24C73B8FEB709805A2BF933FE47476
+LOG: 03-list-runtimes.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+
+--- OBSERVATIONS (not acceptance) ---
+--version output equals 10.0.201: True
+--list-sdks lists 10.0.201: True
+--list-runtimes lists Microsoft.AspNetCore.App 10.0.5: True
+--list-runtimes lists Microsoft.NETCore.App 10.0.5: True
+--list-runtimes lists Microsoft.WindowsDesktop.App 10.0.5: True
+Exit codes: 01-version=0; 02-list-sdks=0; 03-list-runtimes=0
+Any stderr text: 
+
+--- PRESERVATION ---
+Host dotnet.exe hash unchanged: True
+Documentation unchanged records\native-application-register.csv: True
+Documentation unchanged source\native-applications.md: True
+Documentation unchanged pages\native-applications.html: True
+Probe-tree snapshot comparison (five earlier probes, depth 3, size and last-write): 0 entries differ
+Profile paths after: C:\Users\nicka\.dotnet=False (before False); C:\Users\nicka\.nuget=False (before False); C:\Users\nicka\AppData\Roaming\NuGet=True (before True); C:\Users\nicka\AppData\Local\NuGet=True (before True)
+New directory contents (relative path | bytes), first 80:
+  01-version.stderr.log | 0
+  01-version.stdout.log | 10
+  02-list-sdks.stderr.log | 0
+  02-list-sdks.stdout.log | 107
+  03-list-runtimes.stderr.log | 0
+  03-list-runtimes.stdout.log | 476
+  global.json | 112
+New directory totals: files=7
+NOT PERFORMED: restore, build, workload command, package acquisition, WPF or window launch, server start, URL or port connection, edits to documentation or earlier probes.
+LIMITS: tracked-file and snapshot checks are not exhaustive filesystem or network monitoring; outputs show these three commands only, not build, restore, workload health or production pinning.
+MARKDOWN / CSV / GENERATED HTML RESULT INTEGRATION: pending.
+FINISHED 2026-11-25T16:20:01.9577904-05:00

@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.log
+*.cache
+*.dll
+*.pdb
+*.exe
+*.user
+_backups/
+Thumbs.db
+.cli-home/

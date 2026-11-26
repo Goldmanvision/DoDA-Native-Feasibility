@@ -1,0 +1,87 @@
+RUN: 20261124-160359-d0631782
+PLAN: NA-049
+TEST DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001
+STARTED: 2026-11-24T16:03:59.6562412-05:00
+NETWORK BOUNDARY: configuration restrictions only; no sandbox or traffic-monitoring claim.
+LOG BOUND: 2 MB per stream, polled and checked after exit.
+BASELINE: current three documentation hashes and 29 earlier-probe evidence identities verified.
+INPUT: global.json | 4C0B68D0D6C03582DB7D53A68310746A0D6282A64382EF4E289F49829304FE03
+INPUT: NuGet.Config | B4C6A4DFA2B4EC6353B91D57478A2CBBBF775858410AD0D7D6733BAE5A919E9E
+INPUT: WpfXamlRuntimeProbe.csproj | 6BD93983A5DCDDEAB50159B2C7300AE4886195DA4F09F786DF7F070B066ADB3F
+INPUT: Program.cs | 707983FEBD557306E9581AE5A0262401F60018DDE13111002B4BD9087F7761A5
+INPUT: lib\WpfXamlCompileProbe.dll | B1420943AF38D146DFF28A4EC35847567B1DBE22270EA4C84702A0E65ACE2A63
+HOST: C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe | 8645B49C48718AD95852EC96695796E49F91B432BA22B7A84A1CC93F910A7868
+INPUT SOURCE: four exact fenced code blocks from hash-verified NA-049 Markdown plan.
+CHILD CONTROLS: private CLI/cache/temp paths; telemetry opt-out; workload resolver/update notification disabled; ancestor imports disabled; no shared compiler or node reuse.
+CALLER ENVIRONMENT: not modified.
+EXECUTION SCOPE: separate child process only; no assembly loading in ISE; no visible-window calls.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" --version
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001
+TIMEOUT SECONDS: 30
+EXIT: 01-version | 0 | elapsed 0.16 seconds
+01-version STDOUT:
+10.0.201
+
+01-version STDERR:
+
+LOG: 01-version.stdout.log | 47DFED4674E75692B32E63AB0C41341F610AA307494CFAE8DEE6FF6872C9E3D5
+LOG: 01-version.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+SDK SELECTION: 10.0.201 confirmed.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" restore WpfXamlRuntimeProbe.csproj --configfile NuGet.Config --packages .packages -p:NuGetAudit=false -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001
+TIMEOUT SECONDS: 120
+EXIT: 02-restore | 0 | elapsed 0.94 seconds
+02-restore STDOUT:
+  Determining projects to restore...
+  Restored E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001\WpfXamlRuntimeProbe.csproj (in 63 ms).
+
+02-restore STDERR:
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.201
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+
+LOG: 02-restore.stdout.log | 06407632E60215CD90D38085400307845E702A06B656EC227B6672FECA658B9A
+LOG: 02-restore.stderr.log | B297CF6EDDA59B6B981978A338C6EEE1B074146F89A5C1A5280DE405EF815F2A
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" build WpfXamlRuntimeProbe.csproj --no-restore --configuration Debug -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001
+TIMEOUT SECONDS: 120
+EXIT: 03-build | 1 | elapsed 2.88 seconds
+03-build STDOUT:
+E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001\Program.cs(40,38): error CS8121: An expression of type 'UIElementCollection' cannot be handled by a pattern of type 'TextBlock'. [E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001\WpfXamlRuntimeProbe.csproj]
+
+Build FAILED.
+
+E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001\Program.cs(40,38): error CS8121: An expression of type 'UIElementCollection' cannot be handled by a pattern of type 'TextBlock'. [E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001\WpfXamlRuntimeProbe.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:02.64
+
+03-build STDERR:
+
+LOG: 03-build.stdout.log | CD07ACF54D6664A9554E635DB431E06D39789C7A49C74E58DC6AE0E4888F6264
+LOG: 03-build.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+FAILED/BLOCKED: 03-build failed with exit code 1; no fallback authorized.
+NO AUTOMATIC RETRY / FALLBACK / INSTALLATION / WORKLOAD UPDATE / REPAIR.
+TRACKED DOCUMENTATION / HOST / 29 PRIOR-PROBE EVIDENCE IDENTITIES: unchanged.
+RUNTIME-PROBE INPUTS AND RECORDED OUTPUT IDENTITIES: unchanged.
+PROBE FILES AND LOGS RETAINED: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-runtime-001
+FINAL STATUS: FAILED/BLOCKED; do not promote runtime gate.
+SCOPE: library loading, STA control construction and in-memory content checks only.
+VISIBLE WINDOW / MESSAGE LOOP / RENDERING / USER INTERACTION / FULL APPLICATION STARTUP: not tested.
+WEBVIEW2 / AUTHENTICATION / CONTROLLER SUPPORT / PRODUCTION ACCEPTANCE: not tested.
+NETWORK / FILESYSTEM LIMIT: configuration and tracked-file checks are not exhaustive monitoring or sandboxing.
+WORKLOAD DIAGNOSTICS: retain existing unresolved records; no update or repair performed by this wrapper.
+MANUAL SDK-FINDINGS REVIEW: remains separate.
+MARKDOWN / CSV / GENERATED HTML RESULT INTEGRATION: pending.
+FINISHED: 2026-11-24T16:04:05.0252760-05:00

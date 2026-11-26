@@ -1,0 +1,89 @@
+RUN: 20261124-111942-4ab72a54
+PLAN: NA-046
+TEST DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001
+STARTED: 2026-11-24T11:19:42.8238656-05:00
+NETWORK BOUNDARY: empty configured sources; no network sandbox or traffic-monitoring claim.
+LOG BOUND: 2 MB per stream, checked by polling and after process exit.
+INPUT: global.json | 4C0B68D0D6C03582DB7D53A68310746A0D6282A64382EF4E289F49829304FE03
+INPUT: NuGet.Config | B4C6A4DFA2B4EC6353B91D57478A2CBBBF775858410AD0D7D6733BAE5A919E9E
+INPUT: WpfXamlCompileProbe.csproj | DB5F27781148D6B3EABA1B50D9EB22351BA54396AC7CDB049D5A0B37617993DB
+INPUT: ProbeControl.xaml | 5AB76C4B58698AA5E1FDCACD07253B43409DBF03DA66E2EA30175CF573E7028E
+INPUT: ProbeControl.xaml.cs | 9F89A3425694CD686E3DB262C4CD138596E50C0D911EDB16ADB40D257D835654
+HOST: C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe | 8645B49C48718AD95852EC96695796E49F91B432BA22B7A84A1CC93F910A7868
+CHILD ENVIRONMENT: private CLI/cache/temp paths; telemetry opt-out; workload resolver and update notification disabled.
+MSBUILD: ancestor imports disabled; single node; no node reuse or shared compiler.
+CALLER ENVIRONMENT: not modified.
+EARLIER PROBE: 13 recorded evidence identities checked before execution.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" --version
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001
+TIMEOUT SECONDS: 30
+EXIT: 01-version | 0 | elapsed 0.16 seconds
+01-version STDOUT:
+10.0.201
+
+01-version STDERR:
+
+LOG: 01-version.stdout.log | 47DFED4674E75692B32E63AB0C41341F610AA307494CFAE8DEE6FF6872C9E3D5
+LOG: 01-version.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+SDK SELECTION: 10.0.201 confirmed from pinned probe directory.
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" restore WpfXamlCompileProbe.csproj --configfile NuGet.Config --packages .packages -p:NuGetAudit=false -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001
+TIMEOUT SECONDS: 120
+EXIT: 02-restore | 0 | elapsed 0.95 seconds
+02-restore STDOUT:
+  Determining projects to restore...
+  Restored E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001\WpfXamlCompileProbe.csproj (in 63 ms).
+
+02-restore STDERR:
+
+Welcome to .NET 10.0!
+---------------------
+SDK Version: 10.0.201
+
+----------------
+Write your first app: https://aka.ms/dotnet-hello-world
+Find out what's new: https://aka.ms/dotnet-whats-new
+Explore documentation: https://aka.ms/dotnet-docs
+Report issues and find source on GitHub: https://github.com/dotnet/core
+Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+
+LOG: 02-restore.stdout.log | 9A376B1C3AD2F667DD281F69F29EAA958E04AE600CCFF00E2067E4FF1CEF52A3
+LOG: 02-restore.stderr.log | B297CF6EDDA59B6B981978A338C6EEE1B074146F89A5C1A5280DE405EF815F2A
+COMMAND: "C:\Program Files\JetBrains\JetBrains Rider 2026.2.0.2\lib\ReSharperHost\windows-x64\dotnet\dotnet.exe" build WpfXamlCompileProbe.csproj --no-restore --configuration Debug -p:ImportDirectoryBuildProps=false -p:ImportDirectoryBuildTargets=false -p:ImportDirectoryPackagesProps=false -p:UseSharedCompilation=false -m:1 -nr:false
+WORKING DIRECTORY: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001
+TIMEOUT SECONDS: 120
+EXIT: 03-build | 0 | elapsed 3.07 seconds
+03-build STDOUT:
+  WpfXamlCompileProbe -> E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001\bin\Debug\net10.0-windows\WpfXamlCompileProbe.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.81
+
+03-build STDERR:
+
+LOG: 03-build.stdout.log | F5064578F954BEAA1054E5D24D56DD9446E622148FC4470EB08F3DA98B47923E
+LOG: 03-build.stderr.log | E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+BUILD COMMAND: succeeded; artifact verification follows.
+ARTIFACT: bin\Debug\net10.0-windows\WpfXamlCompileProbe.dll | B1420943AF38D146DFF28A4EC35847567B1DBE22270EA4C84702A0E65ACE2A63 | 6144 bytes
+ARTIFACT: obj\project.assets.json | AE9A608B478426851E7EC5C13392D9DF184863E1016418B9CB7B7C0584673BDE | 21985 bytes
+RESTORE ASSETS: zero package-type libraries recorded.
+ARTIFACT: obj\Debug\net10.0-windows\ProbeControl.g.cs | B6B71301A1F540949B13F5AD0C284B9868A05693FE686FF380AE06DAACD10A89 | 3062 bytes
+ARTIFACT: obj\Debug\net10.0-windows\ProbeControl.baml | D65DB2D04F883E0512B72862310F9FE202766EBC51E5DD831DD4F4D42062112F | 814 bytes
+GENERATED SOURCE: ProbeControl partial class and InitializeComponent method found.
+BAML: expected compiled-markup artifact exists and is nonempty; not loaded or rendered.
+TRACKED DOCUMENTATION / HOST / EARLIER PROBE EVIDENCE: unchanged.
+FIVE XAML PROBE INPUT IDENTITIES: unchanged.
+PROBE FILES AND LOGS RETAINED: E:\Dev\DoDA-Native-Feasibility\wpf-xaml-compile-001
+FINAL STATUS: XAML-ONLY COMPILATION AND EXPECTED ARTIFACT CHECKS PASSED.
+LIMIT: tracked-file checks are not exhaustive filesystem-write or network monitoring.
+LIBRARY LOADING / CONTROL INSTANTIATION / OUTPUT LAUNCH: not performed.
+XAML RUNTIME LOADING / VISUAL REVIEW / APPLICATION STARTUP / WEBVIEW2 / AUTHENTICATION / CONTROLLER SUPPORT: not tested.
+SDK/WORKLOAD INSTALLATION / REPAIR / PUBLISHING: not requested by this block.
+NA-045 DIAGNOSTIC: remains recorded; no claim of workload health or repair.
+MARKDOWN / CSV / GENERATED HTML RESULT INTEGRATION: pending.
+FINISHED: 2026-11-24T11:19:47.8470516-05:00
